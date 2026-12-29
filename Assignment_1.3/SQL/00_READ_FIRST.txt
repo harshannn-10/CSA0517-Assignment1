@@ -1,0 +1,4 @@
+CSA0517 DBMS – SQL folder
+Student: Harshan K | Register No.: 1911260183
+
+IMPORTANT: The live Meridian_Museum schema is already populated with over 100,000 lenders (previously observed count: 111,221). Do NOT rerun CREATE DATABASE, table-creation scripts, or GenerateLenders against the live schema. 03_operational_queries.sql contains read-only SELECT statements. Check whether Artifact_Owner already exists before running its CREATE TABLE. Use actual result grids and measured timings from MySQL Workbench; do not invent evidence.
